@@ -1,19 +1,12 @@
-## Hi there 👋
-&#x20;\<div align="center">
-
 # CHARLES OMONDI OMOLLO
 
-### CYBERSECURITY • FULL-STACK DEVELOPMENT • IT SUPPORT • AI INNOVATION
+### CYBERSECURITY | FULL-STACK DEVELOPMENT | IT SUPPORT | AI INNOVATION
 
 **I BUILD. I SECURE. I SOLVE. I CONNECT.**
 
-
-\
-
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=00D4AA&center=true&vCenter=true&width=700&lines=Cybersecurity+%26+IT+Enthusiast;Full-Stack+Web+Developer;Building+SalamaNet+AI;Learning%2C+Building+%26+Innovating](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=900\&color=00D4AA\&center=true\&vCenter=true\&width=700\&lines=Cybersecurity+%26+IT+Enthusiast;Full-Stack+Web+Developer;Building+SalamaNet+AI;Learning%2C+Building+%26+Innovating)" alt="Typing introduction">
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Omosh2003-181717?style=for-the-badge&logo=github)](https://github.com/Omosh2003)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/omollocharles)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:charlesomondi2003@gmail.com)
 
 ---
 
@@ -23,21 +16,23 @@ Hello! I'm **Charles Omondi Omollo**, a technology enthusiast and developer base
 
 I'm passionate about building practical digital solutions, understanding how systems work, and exploring ways to make technology more secure, intelligent and accessible.
 
-My interests span cybersecurity, full-stack web development, IT support, networking, automation and artificial intelligence.
+My interests include:
 
-I enjoy transforming ideas into functional solutions, learning through hands-on projects and continuously improving my technical capabilities.
+- 🔐 Cybersecurity and network security.
+- 💻 Full-stack web application development.
+- 🤖 Artificial intelligence and security innovation.
+- 🛠️ IT support and technical troubleshooting.
+- 🌐 Networking, automation and digital solutions.
 
-- 🎓 **Education:** Bachelor of Business Information Technology & Management — JKUAT (Final Semester).
-- 🔐 **Cybersecurity:** Network security, vulnerability assessment, penetration-testing fundamentals and security monitoring.
-- 💻 **Development:** Web applications, backend systems, APIs and responsive interfaces.
-- 🤖 **AI Innovation:** Exploring AI-assisted security and intelligent digital solutions.
-- 🛠️ **IT Support:** Hardware, software, networking and technical troubleshooting.
-- 🌍 **Location:** Nairobi, Kenya.
-- 🤝 **Open to:** Collaborations, internships, technology opportunities and exciting projects.
+**Education:** Bachelor of Business Information Technology & Management — JKUAT (Final Semester).
+
+**Certification:** Google Cybersecurity Professional Certificate (2024).
+
+**Currently interested in:** Technology opportunities, collaborations, internships and innovative projects.
 
 ---
 
-## 🚀 MY FLAGSHIP PROJECT
+## 🚀 FEATURED PROJECT
 
 ### 🛡️ SALAMANET AI
 
@@ -45,9 +40,7 @@ I enjoy transforming ideas into functional solutions, learning through hands-on 
 
 SalamaNet AI is my flagship cybersecurity-focused web application, designed to make digital safety, security intelligence and threat awareness more accessible.
 
-The project focuses on practical cybersecurity solutions and user-friendly tools for identifying and understanding potential digital threats.
-
-**Key areas of development:**
+Key areas of development include:
 
 - 🔍 Security scanning and threat-awareness workflows.
 - 📩 Suspicious messages and phishing awareness.
@@ -57,50 +50,44 @@ The project focuses on practical cybersecurity solutions and user-friendly tools
 - 🎓 Cybersecurity education and awareness.
 - 💳 Financial transaction risk analysis (under development).
 
-**Technology Stack:**
+**Technology Stack**
 
 `Python` `Django` `Django REST Framework` `PostgreSQL` `SQLite` `HTML5` `CSS3` `JavaScript` `Bootstrap 5` `Pandas` `NumPy` `Matplotlib`
 
-> SalamaNet AI is an actively developing project. Features and integrations are implemented and tested progressively.
+*SalamaNet AI is actively being developed, with features and integrations implemented progressively.*
 
 ---
 
 ## 🧰 TECHNOLOGIES & TOOLS
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,javascript,typescript,php,html,css](https://skillicons.dev/icons?i=python,java,javascript,typescript,php,html,css)" />
-\</p>
+`Python` `Java` `JavaScript` `TypeScript` `PHP` `HTML5` `CSS3`
 
-### Web Development & Frameworks
+**Web Development**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=django,react,nextjs,bootstrap,tailwind,wordpress](https://skillicons.dev/icons?i=django,react,nextjs,bootstrap,tailwind,wordpress)" />
-\</p>
+`Django` `React` `Next.js` `Bootstrap` `Tailwind CSS` `WordPress`
 
-### Databases & Data Analysis
+**Databases**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite](https://skillicons.dev/icons?i=postgres,mysql,sqlite)" /> \</p>
+`PostgreSQL` `MySQL` `SQLite`
 
-### Cybersecurity, Operating Systems & Tools
+**Cybersecurity & Development Tools**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=linux,kali,windows,bash,git,github,vscode](https://skillicons.dev/icons?i=linux,kali,windows,bash,git,github,vscode)" />
-\</p>
+`Kali Linux` `Linux` `Nmap` `Burp Suite` `Wireshark` `Git` `GitHub` `VS Code`
 
-### Technical Areas
+**Technical Areas**
 
-- Network security and troubleshooting
-- Vulnerability assessment
-- Penetration-testing fundamentals
-- Linux environments
-- SIEM and security monitoring concepts
-- Incident response fundamentals
-- Python scripting and automation
-- REST API development
-- Web application development
-- Technical support and troubleshooting
+- Network security and troubleshooting.
+- Vulnerability assessment.
+- Penetration-testing fundamentals.
+- Linux environments.
+- SIEM and security monitoring concepts.
+- Incident response fundamentals.
+- Python scripting and automation.
+- REST API development.
+- Web application development.
+- Technical support and troubleshooting.
 
 ---
 
@@ -108,7 +95,7 @@ The project focuses on practical cybersecurity solutions and user-friendly tools
 
 I'm particularly interested in understanding how digital systems can be protected against evolving threats.
 
-My cybersecurity learning and practical interests include:
+My learning and practical interests include:
 
 - Network reconnaissance and security assessment.
 - Web application security.
@@ -118,50 +105,37 @@ My cybersecurity learning and practical interests include:
 - Phishing and social engineering awareness.
 - AI-assisted threat detection.
 
-**Tools I've explored:**
-
-`Kali Linux` `Nmap` `Burp Suite` `Wireshark` `Linux` `Python`
-
 ---
 
 ## 📜 CERTIFICATIONS & PROFESSIONAL LEARNING
 
 - 🏅 Google Cybersecurity Professional Certificate — Completed (2024).
 - 🌐 Cisco Networking Academy learning.
-- 🔐 Certified Ethical Hacker (CEH) v10 introductory learning and footprinting fundamentals.
+- 🔐 CEH v10 introductory learning and footprinting fundamentals.
 - 💻 Hackviser Windows Fundamentals.
 
 I believe in continuous learning, practical application and responsible technology development.
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 GITHUB
 
-\<div align="center">
+[![GitHub Profile](https://img.shields.io/badge/Visit-My_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Omosh2003)
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Omosh2003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Omosh2003\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics">
+[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-0E9F6E?style=for-the-badge&logo=github)](https://github.com/Omosh2003?tab=repositories)
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Omosh2003&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Omosh2003\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages">
-
-\<img src="[https://streak-stats.demolab.com?user=Omosh2003&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Omosh2003\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak">
-
-\</div>
+[![Activity](https://img.shields.io/badge/View-My_Contributions-238636?style=for-the-badge&logo=github)](https://github.com/Omosh2003?tab=overview)
 
 ---
 
 ## 🌐 CONNECT WITH ME
 
-\<div align="center">
-
-
-
-
-
-
-
-
-
-\</div>
+| Platform | Link |
+|---|---|
+| GitHub | [Omosh2003](https://github.com/Omosh2003) |
+| LinkedIn | [Charles Omondi Omollo](https://www.linkedin.com/in/omollocharles) |
+| Portfolio | [Visit My Portfolio](https://omosh2003.github.io/Portfolio-2.0/#contact) |
+| Email | [charlesomondi2003@gmail.com](mailto:charlesomondi2003@gmail.com) |
 
 ---
 
@@ -171,28 +145,6 @@ I'm always interested in connecting with developers, cybersecurity professionals
 
 Whether it's cybersecurity, software development, IT innovation or artificial intelligence, I'm always ready to learn, collaborate and create.
 
-\<div align="center">
-
 ### BUILD BOLDLY. THINK SECURELY. SOLVE INTELLIGENTLY.
 
-\<img src="[https://komarev.com/ghpvc/?username=Omosh2003&style=for-the-badge&color=0e9f6e](https://komarev.com/ghpvc/?username=Omosh2003\&style=for-the-badge\&color=0e9f6e)" alt="Profile views">
-
 **Thanks for visiting my GitHub profile!** 🚀
-
-\</div>
-
-
-<!--
-**Omosh2003/Omosh2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
